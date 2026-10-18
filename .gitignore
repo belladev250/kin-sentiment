@@ -4,3 +4,5 @@ models/best_transformer/
 .ipynb_checkpoints/
 .DS_Store
 __MACOSX/
+config.bat
+node_modules
